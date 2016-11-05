@@ -2,11 +2,11 @@
 
 ## Step 1. Use Sandbox
 
-Make sure that you are using Sandbox for C/C++ and you have enabled Java Security Manager (Java Policy) for Java. You can read more about sandboxing [here](sandboxing.md).
+Make sure that you are using Sandbox for C/C++ and you have enabled Java Security Manager (Java Policy) for Java. You can read more about sandboxing [here](https://github.com/MySuiLab/MySuiOJ/wiki/Sandbox).
 
 ## Step 2. Use Shield
 
-Shield is not a real protection, but is more than nothing! Make sure that you have enabled Shield for C, C++ and Python. You can read more about Shield [here](shield.md).
+Shield is not a real protection, but is more than nothing! Make sure that you have enabled Shield for C, C++ and Python. You can read more about Shield [here](https://github.com/MySuiLab/MySuiOJ/wiki/Shield).
 
 ## Step 3. Run as Non-Privileged User
 
