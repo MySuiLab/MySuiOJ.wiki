@@ -1,6 +1,3 @@
-Installation
-============
-
 Requirements
 ------------
 
@@ -50,7 +47,7 @@ Important: [Secure Sharif Judge](security.md)
 After Installation
 ------------------
 
-Now that you have installed Sharif Judge, you may want to:
+Now that you have installed MySui Online Judge, you may want to:
 
   * [Add Assignment](add_assignment.md)
   * Change settings (time zone, upload size limit, ...)
