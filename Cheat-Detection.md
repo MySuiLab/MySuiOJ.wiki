@@ -1,6 +1,4 @@
-# Cheat Detection
-
-Sharif Judge uses **[Moss](http://theory.stanford.edu/~aiken/moss)** to detect similar codes. Moss (for a Measure Of Software Similarity) is an automatic system for determining the similarity of programs. To date, the main application of Moss has been in detecting plagiarism in programming classes.
+MySui Online Judge uses **[Moss](http://theory.stanford.edu/~aiken/moss)** to detect similar codes. Moss (for a Measure Of Software Similarity) is an automatic system for determining the similarity of programs. To date, the main application of Moss has been in detecting plagiarism in programming classes.
 
 You can send **Final** submitted codes (those selected by students as "Final Submission") to Moss server with one click.
 
@@ -34,8 +32,8 @@ $opt_d = 0;
 
 ```
 
-Find your user id and use it in Sharif Judge for cheat detection. You don't need to put your user id in any file. Just save your user id in Sharif Judge's Moss page and Sharif Judge will use your user id in Moss perl script.
+Find your user id and use it in MySui Online Judge for cheat detection. You don't need to put your user id in any file. Just save your user id in MySui Online Judge's Moss page and MySui Online Judge will use your user id in Moss perl script.
 
 Your server must have `perl` installed to use Moss.
 
-It is recommended to detect similar codes after assignment finishes. Because Sharif Judge just sends **Final** submissions to Moss and students can change their **Final** submissions before assignment finishes.
+It is recommended to detect similar codes after assignment finishes. Because MySui Online Judge just sends **Final** submissions to Moss and students can change their **Final** submissions before assignment finishes.
