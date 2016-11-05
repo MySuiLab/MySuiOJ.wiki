@@ -1,6 +1,3 @@
-Add Assignment
-==============
-
 See [Sample Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/Sample-Assignment) to learn and test adding assignments by adding a sample assignment.
 
 You can add a new assignment by clicking on "Add" in "Assignments" page. You will see this page:
