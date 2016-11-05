@@ -1,4 +1,4 @@
-MySui Online Judge runs lots of user-submitted arbitrary codes. It should run codes in a restricted environment. So we need tools to sandbox submitted codes in Sharif Judge.
+MySui Online Judge runs lots of user-submitted arbitrary codes. It should run codes in a restricted environment. So we need tools to sandbox submitted codes in MySui Online Judge.
 
 You can improve security by enabling [shield](https://github.com/MySuiLab/MySuiOJ/wiki/Shield) alongside Sandbox.
 
