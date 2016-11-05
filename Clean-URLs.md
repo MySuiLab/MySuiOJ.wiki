@@ -1,5 +1,3 @@
-# Clean URLs
-
 By default, `index.php` is a part of all urls in Sharif Judge. e.g.
 
     http://example.mjnaderi.ir/index.php/dashboard
