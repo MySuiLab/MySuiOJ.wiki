@@ -42,17 +42,17 @@ $application_folder = '/home/mohammad/secret/application';
 * 8.
     **[IMPORTANT]** Move folders `tester` and `assignments` somewhere outside your public directory. Then save their full path in `Settings` page. **These two folders must be writable by PHP.** Submitted files will be stored in `assignments` folder. So it should be somewhere not publicly accessible.
 
-Important: [Secure Sharif Judge](security.md)
+Important: [Secure Sharif Judge]https://github.com/MySuiLab/MySuiOJ/wiki/Security)
 
 After Installation
 ------------------
 
 Now that you have installed MySui Online Judge, you may want to:
 
-  * [Add Assignment](add_assignment.md)
+  * [Add Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/Add-Assignment)
   * Change settings (time zone, upload size limit, ...)
   * [Add Users](users.md#add_users)
-  * **[IMPORTANT]** [Secure Sharif Judge](security.md)
-  * **[IMPORTANT]** Enable [Sandbox](sandboxing.md)
-  * Learn about [Shield](shield.md)
-  * [Enable clean URLs](clean_urls.md)
+  * **[IMPORTANT]** [Secure](https://github.com/MySuiLab/MySuiOJ/wiki/Security)
+  * **[IMPORTANT]** Enable [Sandbox](https://github.com/MySuiLab/MySuiOJ/wiki/Sandbox)
+  * Learn about [Shield](https://github.com/MySuiLab/MySuiOJ/wiki/Shield)
+  * [Enable clean URLs](https://github.com/MySuiLab/MySuiOJ/wiki/Clean-URLs)
