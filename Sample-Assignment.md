@@ -1,6 +1,4 @@
-# Sample Assignment
-
-Here is a sample assignment for testing Sharif Judge. Add this assignment by clicking on `Add` in `Assignments` page.
+Here is a sample assignment for testing MySui Online Judge. Add this assignment by clicking on `Add` in `Assignments` page.
 
 ## Problems
 
@@ -28,7 +26,7 @@ Upload a `c` or `zip` file! (This problem is "Upload Only", and will not be judg
 
 ## Tests
 
-Tests follow [this structure](tests_structure.md).
+Tests follow [this structure](https://github.com/MySuiLab/MySuiOJ/wiki/Tests-Structure).
 
 You can find the zip file of the tests in Assignments folder.
 
