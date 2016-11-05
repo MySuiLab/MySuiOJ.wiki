@@ -5,7 +5,7 @@
  - [添加任务／比赛](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B7%BB%E5%8A%A0%E4%BB%BB%E5%8A%A1%EF%BC%8F%E6%AF%94%E8%B5%9B)
  - [安全相关](https://github.com/MySuiLab/MySuiOJ/wiki/%E5%AE%89%E5%85%A8%E7%9B%B8%E5%85%B3)
  - [沙箱](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B2%99%E7%AE%B1)
- - [联系我们/社区](http://club.mysui.org)
+ - [联系我们-社区](http://club.mysui.org)
 - en_US
  - [Development team](https://github.com/MySuiLab/MySuiOJ/wiki/Development-team)
  - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/Installation)
@@ -18,4 +18,4 @@
  - [Sandbox](https://github.com/MySuiLab/MySuiOJ/wiki/Sandbox)
  - [Shield](https://github.com/MySuiLab/MySuiOJ/wiki/Shield)
  - [Security](https://github.com/MySuiLab/MySuiOJ/wiki/Security)
- - [Contact us/community](http://club.mysui.org)
+ - [Contact us-community](http://club.mysui.org)
