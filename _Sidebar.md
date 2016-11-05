@@ -1,4 +1,10 @@
 - [Demo](http://demo.cn.mysui.org)
+- [zh_CN]
+ - [开发团队](https://github.com/MySuiLab/MySuiOJ/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
+ - [安装](https://github.com/MySuiLab/MySuiOJ/wiki/installation)
+ - [添加任务／比赛](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B7%BB%E5%8A%A0%E4%BB%BB%E5%8A%A1%EF%BC%8F%E6%AF%94%E8%B5%9B)
+ - [安全相关](https://github.com/MySuiLab/MySuiOJ/wiki/%E5%AE%89%E5%85%A8%E7%9B%B8%E5%85%B3)
+ - [沙箱](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B2%99%E7%AE%B1)
 - [en_US]
  - [Development team](https://github.com/MySuiLab/MySuiOJ/wiki/Development-team)
  - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/installation)
@@ -11,9 +17,3 @@
  - [Sandbox](https://github.com/MySuiLab/MySuiOJ/wiki/Sandbox)
  - [Shield](https://github.com/MySuiLab/MySuiOJ/wiki/Shield)
  - [Security](https://github.com/MySuiLab/MySuiOJ/wiki/Security)
-- [zh_CN]
- - [开发团队](https://github.com/MySuiLab/MySuiOJ/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
- - [安装](https://github.com/MySuiLab/MySuiOJ/wiki/installation)
- - [添加任务／比赛](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B7%BB%E5%8A%A0%E4%BB%BB%E5%8A%A1%EF%BC%8F%E6%AF%94%E8%B5%9B)
- - [安全相关](https://github.com/MySuiLab/MySuiOJ/wiki/%E5%AE%89%E5%85%A8%E7%9B%B8%E5%85%B3)
- - [沙箱](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B2%99%E7%AE%B1)
