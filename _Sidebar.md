@@ -7,7 +7,7 @@
  - [沙箱](https://github.com/MySuiLab/MySuiOJ/wiki/%E6%B2%99%E7%AE%B1)
 - [en_US]
  - [Development team](https://github.com/MySuiLab/MySuiOJ/wiki/Development-team)
- - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/installation)
+ - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/Installation)
  - [Clean URLs](https://github.com/MySuiLab/MySuiOJ/wiki/Clean-URLs)
  - [Users](https://github.com/MySuiLab/MySuiOJ/wiki/Users)
  - [Add Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/add_assignment)
