@@ -2,7 +2,7 @@ See [Sample Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/Sample-Assignme
 
 You can add a new assignment by clicking on "Add" in "Assignments" page. You will see this page:
 
-![Add Assignment](img/add_assignment.png)
+![Add Assignment](http://p1.bqimg.com/4851/5240002fcd7b9c3f.png)
 
 There are several settings in "Add Assignment" page:
 
