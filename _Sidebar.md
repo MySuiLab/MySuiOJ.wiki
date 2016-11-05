@@ -10,7 +10,7 @@
  - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/Installation)
  - [Clean URLs](https://github.com/MySuiLab/MySuiOJ/wiki/Clean-URLs)
  - [Users](https://github.com/MySuiLab/MySuiOJ/wiki/Users)
- - [Add Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/add_assignment)
+ - [Add Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/Add-Assignment)
  - [Sample Assignment](https://github.com/MySuiLab/MySuiOJ/wiki/Sample-Assignment)
  - [Tests Structure](https://github.com/MySuiLab/MySuiOJ/wiki/Tests-Structure)
  - [Cheat Detection](https://github.com/MySuiLab/MySuiOJ/wiki/Cheat-Detection)
