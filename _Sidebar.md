@@ -1,5 +1,6 @@
 - [Demo](https://qduoj.com)
 - [开发团队](https://github.com/MySuiLab/MySuiOJ/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
+- [Development team](https://github.com/MySuiLab/MySuiOJ/wiki/Development-team)
 - [安装](https://github.com/MySuiLab/MySuiOJ/wiki/installation)
 - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/installation)
 - [Clean URLs](https://github.com/MySuiLab/MySuiOJ/wiki/Clean-URLs)
