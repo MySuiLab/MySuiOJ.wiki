@@ -18,4 +18,4 @@
  - [Sandbox](https://github.com/MySuiLab/MySuiOJ/wiki/Sandbox)
  - [Shield](https://github.com/MySuiLab/MySuiOJ/wiki/Shield)
  - [Security](https://github.com/MySuiLab/MySuiOJ/wiki/Security)
- - [Contact us-community](http://club.mysui.org)
+ - [Contact us-Community](http://club.mysui.org)
