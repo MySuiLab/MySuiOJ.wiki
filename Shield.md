@@ -1,12 +1,10 @@
-# Shield
-
 Shield is an extremely simple mechanism to forbid running of potentially harmful codes.
 
 Shield is not a sandboxing solution. Shield provides only a partial protection against trivial attacks. Real protection against untrusted code comes only by enabling [Sandbox](https://github.com/MySuiLab/MySuiOJ/wiki/Sandbox).
 
 ## Shield for C/C++
 
-By enabling Shield for C/C++, Sharif Judge just adds some `#define`s at the beginning of submitted C/C++ code before running.
+By enabling Shield for C/C++, MySui Online Judge just adds some `#define`s at the beginning of submitted C/C++ code before running.
 
 For example we can forbid using `goto` by adding this line at the beginning of submitted code:
 
